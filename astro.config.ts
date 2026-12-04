@@ -323,6 +323,7 @@ export default defineConfig({
 	},
 	server: {
 		port: 1111,
+		allowedHosts: true,
 	},
 	integrations,
 	vite: {
